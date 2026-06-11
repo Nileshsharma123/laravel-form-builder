@@ -12,7 +12,7 @@
 }
 
 .app-header1.header {
-  padding-left: 100px;
+  padding-left: 250px;
 }
 
 .app-header1.header .header-brand {
@@ -147,6 +147,7 @@
   body.search-show .form-inline .nav-search {
     display: block;
   }
+  
   .search-show .nav-search {
     padding: 15px !important;
     left: 0;
@@ -967,10 +968,10 @@ code {
 }
 
 .form-label {
-  font-weight: 600;
-  font-size: 13px;
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 4px;
 }
-
 .form-horizontal a i {
   color: rgba(92, 87, 118, 0.5);
 }
@@ -1041,6 +1042,7 @@ code {
 .header-user .user-img {
   margin-top: 0;
   padding: 1px 8px;
+  font-weight: 500;
 }
 
 .header-user .user-img img {
@@ -1063,7 +1065,35 @@ code {
   -webkit-box-shadow: none;
           box-shadow: none;
 }
-
+ 
+ 
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 10px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+      color: #9098b8;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-item:hover { background: rgba(255,255,255,0.06); color: #fff; }
+    .nav-item.active { background: #3B4EF0; color: #fff; }
+    .nav-item i { font-size: 17px; flex-shrink: 0; }
+    .nav-label { flex: 1; }
+      .badge {
+      margin-left: auto;
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 10px;
+      font-weight: 600;
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+    }
+ 
 .card-header {
   padding: 1rem 1.5rem;
 }
@@ -1114,9 +1144,12 @@ code {
   .sidebar-gone .app-header1.header {
     padding-left: 0;
   }
-  .sidebar-gone.sidenav-toggled .app-header1.header {
-    padding-left: 0px;
-  }
+
+  .sidebar-gone .nav-item {
+
+    padding: 6px 10px;
+  
+}
 }
 
 @media (min-width: 768px) and (max-width: 991px) {
@@ -1285,6 +1318,20 @@ code {
   .app-header2 .collapse:not(.show) {
     display: block;
   }
+
+}
+
+@media (max-width: 1199px) {
+
+     .sidebar-gone .nav-item {
+        padding: 6px 10px;
+    }
+    .app-header1.header {
+    padding-left: 220px;
+}
+   .sidenav-toggled .content-wrapper {
+        margin-left: 220px;
+    }
 }
 
 @media (max-width: 767px) {

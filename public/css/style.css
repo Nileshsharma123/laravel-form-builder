@@ -2227,11 +2227,7 @@ fieldset:disabled a.btn {
     box-shadow: 0 0 0 2px rgba(241, 196, 15, 0.1);
 }
 
-.btn-danger {
-    color: #fff;
-    background-color: #f84242;
-    border-color: #f84242;
-}
+
 
 .btn-danger:hover {
     color: #fff;
@@ -2407,6 +2403,10 @@ fieldset:disabled a.btn {
 .btn-outline-success:not(:disabled):not(.disabled).active:focus,
 .btn-outline-success:not(:disabled):not(.disabled):active:focus {
     box-shadow: 0 0 0 2px rgba(94, 186, 0, 0.1);
+}
+
+.user-name{
+    width:30px; height:30px; border-radius:50%; background:#EEEDFE; color:#3C3489; display:flex; align-items:center; justify-content:center; font-weight:500; font-size:13px;
 }
 
 .show>.btn-outline-success.dropdown-toggle:focus {
@@ -11914,6 +11914,9 @@ a.tag-addon:hover {
     border-bottom-color: transparent;
 }
 
+body.sidenav-toggled .badge{
+    display:none
+}
 .self {
     justify-content: flex-end;
     align-items: flex-end;
@@ -12709,8 +12712,8 @@ pre code {
 }
 
 hr {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
+    margin-top: 1rem;
+    margin-bottom:1rem;
 }
 
 pre {
@@ -17765,7 +17768,12 @@ dd {
         margin: 0;
     }
 }
+@media (min-width: 767px) {
 
+body.sidenav-toggled .app-sidebar ul li a{
+    font-size: 0;
+}
+}
 @media (max-width: 767px) {
 
     .books-categories.item-all-cat .row .item-all-card,

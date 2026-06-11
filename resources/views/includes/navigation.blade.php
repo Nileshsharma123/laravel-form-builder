@@ -31,15 +31,15 @@
                                 <i class="fe fe-more-vertical header-icons navbar-toggler-icon"></i>
                             </button>
                             <div class="p-0 mb-0 navbar navbar-expand-lg  responsive-navbar navbar-dark  ">
-                                <div class="navbar-collapse collapse" id="navbarSupportedContent-4">
+                                <div>
+                                     <!-- class="navbar-collapse collapse" id="navbarSupportedContent-4" -->
                                     <div class="d-flex">                                
-                                        <div class="dropdown header-user ">
-                                            <a href="javascript:void(0)" class="nav-link leading-none user-img"
+                                        <div class="dropdown header-user d-flex gap-1 align-items-center">
+                                            <div class="user-name">G</div>
+                                            <a href="javascript:void(0)" class="nav-link  p-0 leading-none user-img text-dark ms-1 d-none d-sm-block "
                                                 data-bs-toggle="dropdown">
-                                                <!-- <img src="" alt="profile-img" class="avatar ms-2">  -->
-                                                <strong
-                                                    class="text-dark"
-                                                    style="margin: 0px 10px;">Guest User</strong>
+                                                Guest User
+                                          
                                             </a>
                                         </div>
                                     </div>
@@ -62,8 +62,47 @@
                 </a>
 
                 <ul class="side-menu">
-
+                    <li>
+      <a class="nav-item " href="#">
+        <i class="bi-house-door"></i>
+        <span class="nav-label">Dashboard</span>
+      </a>
+</li>
+   <li>
+      <a class="nav-item active" href="#">
+        <i class="bi bi-ui-checks"></i>
+        <span class="nav-label">Forms</span>
+        <span class="badge">12</span>
+      </a>
+      </li>
+   <li>
+      <a class="nav-item" href="#">
+        <i class="bi bi-people "></i>
+        <span class="nav-label">Users</span>
+      </a>
+      </li>
+   <li>
+      <a class="nav-item" href="#">
+        <i class="bi bi-bar-chart"></i>
+        <span class="nav-label">Analytics</span>
+      </a>
+      </li>
+   <li>
+      <a class="nav-item" href="#">
+        <i class="bi bi-send"></i>
+        <span class="nav-label">Submissions</span>
+        <span class="badge red">3</span>
+      </a>
+      </li>
+   <li>
+      <a class="nav-item" href="#">
+        <i class="bi bi-gear "></i>
+        <span class="nav-label">Settings</span>
+      </a>
+      </li>
                 </ul>
+
+                
             </aside>
         </div>
     </div>
